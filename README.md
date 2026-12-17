@@ -10,7 +10,7 @@ My customer service experience has taught me to listen, solve problems, and expl
 
 | Area | Tools and knowledge |
 | --- | --- |
-| Programming | Python, SQL, HTML5 |
+| Programming | Python, SQL |
 | Operating systems | Linux CLI, Windows, macOS |
 | Security and networking | Wireshark, PCAP analysis, SMTP, TCP/IP, NIST Cybersecurity Framework |
 | Monitoring and analysis | auditd, auditctl, ausearch, Splunk, SPL, Netdata |
