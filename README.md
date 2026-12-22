@@ -38,7 +38,7 @@ My customer service experience has taught me to listen, solve problems, and expl
 
 **Georgia State University**  
 Bachelor of Science in Computer Information Systems, Cybersecurity  
-Expected graduation: May 2028
+Expected graduation: May 2029
 
 **Google Cybersecurity Professional Certificate** · 2024
 
